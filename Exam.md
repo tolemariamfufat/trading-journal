@@ -1,6 +1,12 @@
-Deebii sirriidha jettu filadhu.
+QormaataSubject Area Method (ATEP 5301–5303)
 
-1.      Afaan unkaa irratti waan bu’uureffateef afaan barachuun unkaalee kanneen akka qubee, birsaga, fufii fi kkf irra deddebiitiin barsiistu sirrii kan jedhu yaaxina kami?
+Yeroon kenname: 1:00
+
+Maqaa: ________________________________________ Lakkoofsa: ___________________
+
+I.                    Deebii sirriidha jettu filadhu.
+
+1.      Afaan unkaa irratti waan bu’uureffateef afaan barachuun unkaalee kanneen akka qubee, birsaga, fufii fi kkf irra deddebiitiin barsiistu sirriidha kan jedhu yaaxina kami?
 
 a.      Structuralism b. Generative Grammar c. Functionalism D. Pragmatics
 
@@ -20,50 +26,64 @@ a.      Structuralism b. Generative Grammar c. Functionalism D. Pragmatics
 
 **a.**      Psycholinguistics b. Generative Grammar c. Applied Linguistics D. Pragmatics
 
-II.
-
-Kanneen armaan gadii ‘soba’ ykn ‘dhugaa’ jedhi.
+II.                  Kanneen armaan gadii ‘soba’ ykn ‘dhugaa’ jedhi.
 
 6.      Xiyyeeffannoon barannoon afaan lammaffaa dhageeffachuufi dubbachuu qofa ta’uu danda’a.
 
-7.      Xiyeeffannoon barannoon afaan dhalootaa dubbisuuf barreessuudha.
+7.      Xiyeeffannoon barannoon Afaan Oromoo kutaalee 1-4 dubbisuu barachuudha.
 
-8.      Jalqabni barannoon afaan dhalootaa sagalee gurraan dhaga’ame kamuu addaan baasuudha.
+8.      Xiyeeffannoon barnoota Afaan Oromoo kutaalee 5ffaa olii barachuuf dubbisuudha.
 
-9.      Malli baruu barsiisuu walitti makuufi addadda qooduu phonics jedhama.
+9.      Jalqabni barannoon afaan dhalootaa sagalee gurraan dhaga’ame kamuu addaan baasuudha.
 
 10. Hubannoon barruu irraa hiika ijaaruudha; kunis galma dubbisuuti.
 
-III.
+III.                Yaadrimeewwan 'A' jala jiran kanneen 'B' jala jiran waliin walitti firoomsi.  
+A                                                                            B
 
-11. Yaadrimeewwan 'A' jala jiran kanneen 'B' jala jiran waliin walitti firoomsi.  
-A                                                                                    B
+11.  _Hubannoo Dhamsagaa                       a. Qubeewwan gurraan adda baasuu_
 
-12.  _Hubannoo Dhamsagaa                       a. Qubeewwan gurraan adda baasuu_
+12.  Ga'umsa                                                    b. Galma dubbisuu
 
-13.  Ga'umsa                                                    b. Galma dubbisuu
+13.  _Hubannoo                                                 c. Haala Otomatikii ta'een dubbisuu_
 
-14.  _Hubannoo                                                 c. Haala Otomatikii ta'een dubbisuu_
+14. Ibsa                                                               d. Hiika kennanii dubbisuu
 
-15. Ibsa                                                               d. Hiika kennanii dubbisuu
-
-16.  Hubannoo Qubdhamsagaa               e. Yeroo murtaa'e keessatti dubbisuu  
+15.  Hubannoo Qubdhamsagaa               e. Yeroo murtaa'e keessatti sirriitti dubbisuu  
                                                                           f. Sagalee qubee mallattoosaatti firoomsuu
 
-17. Jecha ‘Haalluu’ jedhuuf kartaa yaadaa ‘concept map’ fakkiitiin agarsiisii.
+IV.               Gaaffilee aremaan gadii haala gaafatamteen deebisi.
 
-18. Yeroo jalqabaatiif qubee ‘a’ barsiisuuf dalaga mala baruu barsiisuu barreessi.
+16. Jechoota armaan gadii  kartaa yaadaa ‘concept map’ tiin agarsiisii:
 
-a.      Nan hojjedha:
+Jechoota: kallattii, Baha, Lixa, Kaaba, Kibbaa, Baha Kaabaa, Baha Kibbaa, Kaaba Bahaa.
 
-b.      Nihojjenna:
+17. Faayidaalee gaaffiiwwanii **dubbisaaf damaqina kenna**, **akka tilmaamu taasisa**, **irra deebi’anii dubbisuu gaafata** jedhan keessaa filadhuuti bakka duwwaa guuti.
 
-c.      Nihojjtta:
+a.      Gaaffii dubbisa duraa:_____________________________________________
 
-19. Ga’umsi ulagaawwan___________________, __________________fi ____________ madaalama.
+b.      Gaaffii yeroo dubbisaa: ___________________________________________
 
-20. Boqonnaa barannoo tokkoof Yaada bu’uuraafi mataduree barreessi;
+c.      Gaaffii dubbisa booda: _____________________________________________
+
+18. Ga’umsaan dubbisuun ulagaawwan___________________, __________________fi ____________ madaalama.
+
+19. Boqonnaa barannoo tokkoof Yaada bu’uuraafi mataduree barreessi;
 
 a.      Yaada bu’uuraa:
 
 b.      Mataduree:
+
+20.  Odeeffannoowwan Karoora barannoo (lesson plan) keessatti hammatamuu qaban 6 tarreessi:
+
+a.     _______________________
+
+b.     _________________________
+
+c.     ______________________
+
+d.     ________________________
+
+e.     _________________________
+
+f.      ____________________________
