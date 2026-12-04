@@ -1,0 +1,4 @@
+- The separate self sees consciousness or aware being through separateness or local perception so it sees the world as multiplicity and diversity. 
+- Such glass of perception of separate self is symbolically represented gravitational lensing.
+- This works across globe, continent, country, region, clan, community etc.
+- Dark energy is the collapse of such distortion to reveal that there is only one reality out there, that is aware being. They call it singularity. 
