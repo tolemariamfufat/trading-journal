@@ -7,7 +7,7 @@
 # Swing trades
 ##### Daily - 4Hour - 1Hour
 # Short term trades:
-#### 4Hour - 1Hour -15Minutes
+##### 4Hour - 1Hour -15Minutes
 # Day trades and scalps:
-#### 1Hour - 15Minutes - 5Minutes
+##### 1Hour - 15Minutes - 5Minutes
 
