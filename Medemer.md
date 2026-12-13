@@ -1,0 +1,1 @@
+![](Medemer_Grand_Strategy_Main_Points%20(1).pdf)
